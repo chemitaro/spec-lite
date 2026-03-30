@@ -1,0 +1,13 @@
+.DS_Store
+*.swp
+*.swo
+*~
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
+tmp/
+temp/
